@@ -1,0 +1,17 @@
+programa
+{
+	funcao inicio ()
+	{
+		
+		real base, altura, area 
+		escreva("digite a base ")
+	    leia(base)
+	    
+	    escreva("qual a altura ")
+	    leia(altura)
+	    
+	    area = base*altura 
+	    
+	    escreva("a area do retângulo e:", area )
+	}
+}
